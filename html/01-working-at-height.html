@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01｜高空作業防墜保命指南</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #e5e7eb;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+      color: #1f2937;
+      display: flex;
+      justify-content: center;
+      padding: 24px 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #ffffff;
+      padding: 16mm 15mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10mm;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+    }
+
+    /* Header */
+    .header {
+      border: 2px solid #1f2937;
+      border-radius: 12px;
+      padding: 14px 18px;
+      background: #f8fafc;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 3px 10px;
+      border: 1.5px solid #1f2937;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      background: #ffffff;
+    }
+
+    .header h1 {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .core-summary {
+      font-size: 16px;
+      font-weight: 600;
+      color: #374151;
+      padding-top: 8px;
+      border-top: 1px dashed #9ca3af;
+    }
+
+    /* Modular Grid */
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 8mm;
+      align-content: stretch;
+    }
+
+    .card {
+      border: 1.8px solid #374151;
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: #ffffff;
+    }
+
+    .card-full {
+      grid-column: 1 / -1;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #d1d5db;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .card-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border: 1px solid #6b7280;
+      border-radius: 6px;
+      color: #4b5563;
+      white-space: nowrap;
+    }
+
+    .metric-box {
+      border: 1.5px dashed #4b5563;
+      border-radius: 8px;
+      padding: 10px 12px;
+      text-align: center;
+      background: #f9fafb;
+    }
+
+    .metric-value {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+    }
+
+    .metric-label {
+      font-size: 13px;
+      color: #4b5563;
+      margin-top: 2px;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 16px;
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .checklist-item {
+      border: 1px solid #9ca3af;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 15px;
+      line-height: 1.45;
+      background: #f9fafb;
+    }
+
+    /* Placeholder note for Stage 3 illustration area */
+    .visual-note {
+      border: 1.5px dotted #9ca3af;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      color: #6b7280;
+      text-align: center;
+      margin-top: auto;
+    }
+
+    /* Footer */
+    .footer {
+      border: 2px solid #1f2937;
+      border-radius: 12px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #f8fafc;
+    }
+
+    .footer-slogan {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .footer-meta {
+      font-size: 12px;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .page {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="tag">職業安全衛生圖卡 01｜高空作業安全</div>
+      <h1>高空作業防墜保命指南</h1>
+      <p class="core-summary">核心原則：高度達 ≥ 2 m 就是高風險，護欄優先、背負安全帶確實鉤掛！</p>
+    </header>
+
+    <section class="grid">
+      <!-- 模組 1 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">1. 高處作業紅線與風險</h2>
+          <span class="card-badge">風險辨識</span>
+        </div>
+        <div class="metric-box">
+          <div class="metric-value">高度 ≥ 2 m</div>
+          <div class="metric-label">邊緣及開口作業即須採取防墜措施</div>
+        </div>
+        <ul>
+          <li><strong>三大破口</strong>：開口無護欄、施工架不穩、安全帶無處鉤掛</li>
+          <li><strong>踏穿禁忌</strong>：嚴禁直接踩踏石綿瓦、採光罩等易踏穿屋頂</li>
+        </ul>
+      </article>
+
+      <!-- 模組 2 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">2. 防墜防護優先順序</h2>
+          <span class="card-badge">三層防護</span>
+        </div>
+        <ol>
+          <li><strong>護欄／護蓋</strong>：邊緣開口優先設置堅固護欄或固定護蓋</li>
+          <li><strong>工作台／安全網</strong>：架設合格施工架，無法設平台時張掛安全網</li>
+          <li><strong>個人防墜具</strong>：確實穿戴<strong>全身背負式安全帶</strong>與工程安全帽</li>
+        </ol>
+        <div class="visual-note">［Stage 3 插圖預留：工程帽黑貓示範安全防護裝備］</div>
+      </article>
+
+      <!-- 模組 3 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">3. 安全帶鉤掛「高掛低用」</h2>
+          <span class="card-badge">正確用法</span>
+        </div>
+        <ul>
+          <li><strong>高掛低用</strong>：掛鉤務必<strong>高於</strong>腰部或繫掛點，縮短墜落距離</li>
+          <li><strong>獨立錨點</strong>：鉤掛專用安全母索或穩固結構，嚴禁掛脆弱欄杆</li>
+          <li><strong>雙鉤交替</strong>：移動或上下梯時雙掛鉤交替鉤掛，確保不斷線</li>
+        </ul>
+      </article>
+
+      <!-- 模組 4 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">4. 上工前 4 檢查口訣</h2>
+          <span class="card-badge">自我檢查</span>
+        </div>
+        <ul class="checklist-grid">
+          <li class="checklist-item">☐ <strong>一檢護欄</strong><br />開口護蓋牢不牢</li>
+          <li class="checklist-item">☐ <strong>二檢母索</strong><br />安全母索穩不穩</li>
+          <li class="checklist-item">☐ <strong>三檢扣環</strong><br />背負安全帶扣緊沒</li>
+          <li class="checklist-item">☐ <strong>四檢天氣</strong><br />強風大雨不上架</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-slogan">✔ 保命口訣：高掛低用不偷懶，安全上下平安歸！</div>
+      <div class="footer-meta">A4 排版預覽｜01-working-at-height</div>
+    </footer>
+  </main>
+</body>
+</html>

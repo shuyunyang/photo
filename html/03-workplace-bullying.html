@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03｜職場霸凌與不法侵害預防</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #e5e7eb;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+      color: #1f2937;
+      display: flex;
+      justify-content: center;
+      padding: 24px 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #ffffff;
+      padding: 16mm 15mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10mm;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+    }
+
+    /* Header */
+    .header {
+      border: 2px solid #1f2937;
+      border-radius: 12px;
+      padding: 14px 18px;
+      background: #f8fafc;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 3px 10px;
+      border: 1.5px solid #1f2937;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      background: #ffffff;
+    }
+
+    .header h1 {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .core-summary {
+      font-size: 16px;
+      font-weight: 600;
+      color: #374151;
+      padding-top: 8px;
+      border-top: 1px dashed #9ca3af;
+    }
+
+    /* Modular Grid */
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 8mm;
+      align-content: stretch;
+    }
+
+    .card {
+      border: 1.8px solid #374151;
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: #ffffff;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #d1d5db;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .card-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border: 1px solid #6b7280;
+      border-radius: 6px;
+      color: #4b5563;
+      white-space: nowrap;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .compare-box {
+      border: 1px solid #9ca3af;
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #f9fafb;
+      font-size: 14.5px;
+      line-height: 1.5;
+    }
+
+    .compare-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border: 1px solid #374151;
+      border-radius: 4px;
+      margin-right: 6px;
+    }
+
+    .visual-note {
+      border: 1.5px dotted #9ca3af;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      color: #6b7280;
+      text-align: center;
+      margin-top: auto;
+    }
+
+    /* Footer */
+    .footer {
+      border: 2px solid #1f2937;
+      border-radius: 12px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #f8fafc;
+    }
+
+    .footer-slogan {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .footer-meta {
+      font-size: 12px;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .page {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="tag">職業安全衛生圖卡 03｜心理與職場保護</div>
+      <h1>職場霸凌與不法侵害預防</h1>
+      <p class="core-summary">核心原則：拒絕言語、孤立與權勢壓迫，保留證據勇敢發聲！</p>
+    </header>
+
+    <section class="grid">
+      <!-- 模組 1 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">1. 什麼是職場霸凌？</h2>
+          <span class="card-badge">定義辨識</span>
+        </div>
+        <ul>
+          <li><strong>權勢關係</strong>：內部人員利用職務或權勢，逾越業務合理範圍</li>
+          <li><strong>行為特徵</strong>：<strong>持續性</strong>或<strong>情節重大</strong>不當言行，危害身心健康</li>
+          <li><strong>常見態樣</strong>：公開羞辱謾罵、惡意孤立、不合理工作量或刻意刁難</li>
+        </ul>
+      </article>
+
+      <!-- 模組 2 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">2. 合理管理 vs 霸凌界線</h2>
+          <span class="card-badge">對照分辨</span>
+        </div>
+        <div class="compare-box">
+          <span class="compare-label">OK 合理管理</span>依事證給予工作指導、具體考核與改善建議
+        </div>
+        <div class="compare-box">
+          <span class="compare-label">NG 職場霸凌</span>人身攻擊、威脅恐嚇、散布謠言、強迫處理私務
+        </div>
+        <div class="compare-box">
+          <span class="compare-label">外部不法侵害</span>遭客戶、民眾等第三方肢體暴力、騷擾或言語恐嚇
+        </div>
+      </article>
+
+      <!-- 模組 3 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">3. 遇到霸凌三步自保</h2>
+          <span class="card-badge">行動指南</span>
+        </div>
+        <ol>
+          <li><strong>冷靜蒐證</strong>：記下時間、地點與對話（截圖、錄音、就醫紀錄）</li>
+          <li><strong>內部申訴</strong>：向公司人資、職安單位或指定申訴管道正式提出</li>
+          <li><strong>外部求助</strong>：未獲處理或對象為最高負責人，向地方勞工主管機關申訴</li>
+        </ol>
+        <div class="visual-note">［Stage 3 插圖預留：工程帽黑貓拿放大鏡與筆記本示範蒐證］</div>
+      </article>
+
+      <!-- 模組 4 -->
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">4. 打造零霸凌友善職場</h2>
+          <span class="card-badge">共同守護</span>
+        </div>
+        <ul>
+          <li><strong>雇主責任</strong>：訂定並公開防治規範；接獲申訴立即隔離保護與公正調查</li>
+          <li><strong>同事互助</strong>：「不參與、不旁觀、主動關心」，接住受傷的夥伴</li>
+          <li><strong>心理安全</strong>：尊重界線、理性溝通，讓每位員工安心工作</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-slogan">✔ 行動口訣：冷靜留證、拒絕沉默，零霸凌從你我做起！</div>
+      <div class="footer-meta">A4 排版預覽｜03-workplace-bullying</div>
+    </footer>
+  </main>
+</body>
+</html>
